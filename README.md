@@ -1,2 +1,1 @@
-# Devops Lab
-Day 1: Git basics
+Version from conflict-test
